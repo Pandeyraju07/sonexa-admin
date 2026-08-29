@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #0B0B0F;
+    color: #F3F4F6;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0B0F;
+}
+::-webkit-scrollbar-thumb {
+  background: #282834;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7C3AED;
+}
+
+/* Custom Utilities for Theme Colors in v4 */
+.bg-background { background-color: #0B0B0F; }
+.bg-surface { background-color: #15151B; }
+.bg-surface-light { background-color: #1F1F28; }
+.bg-surface-elevated { background-color: #282834; }
+.bg-primary { background-color: #7C3AED; }
+.bg-primary-hover:hover { background-color: #6D28D9; }
+.text-primary { color: #7C3AED; }
+.text-primary-light { color: #8B5CF6; }
+.text-secondary { color: #EC4899; }
+.fill-secondary { fill: #EC4899; }
+.border-primary { border-color: #7C3AED; }
+.border-primary\/30 { border-color: rgba(124, 58, 237, 0.3); }
+.border-primary\/20 { border-color: rgba(124, 58, 237, 0.2); }
+.bg-primary\/20 { background-color: rgba(124, 58, 237, 0.2); }
+.bg-primary\/10 { background-color: rgba(124, 58, 237, 0.1); }
+.bg-primary\/15 { background-color: rgba(124, 58, 237, 0.15); }
+.bg-secondary\/30 { background-color: rgba(236, 72, 153, 0.3); }
+.bg-secondary { background-color: #EC4899; }
+.shadow-primary\/30 { box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.3); }
+.shadow-primary\/40 { box-shadow: 0 15px 30px -5px rgba(124, 58, 237, 0.4); }
+.shadow-secondary\/30 { box-shadow: 0 10px 25px -5px rgba(236, 72, 153, 0.3); }
+.shadow-secondary\/40 { box-shadow: 0 15px 30px -5px rgba(236, 72, 153, 0.4); }
