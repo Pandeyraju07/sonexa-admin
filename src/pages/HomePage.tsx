@@ -18,7 +18,7 @@ interface PodcastItem {
 }
 
 const PODCAST_CATEGORIES = [
-  'All', 'Technology', 'Business', 'Comedy', 'True Crime', 'Health', 'Science', 'News'
+  'Hindi (हिंदी)', 'All', 'Hindi Stories', 'Technology', 'Business', 'Comedy', 'True Crime', 'Health', 'Science', 'News'
 ];
 
 export const HomePage: React.FC = () => {
@@ -271,7 +271,7 @@ export const HomePage: React.FC = () => {
                   {podcasts[0].title}
                 </h3>
                 <p className="text-sm text-gray-300 line-clamp-2">
-                  Hosted by {podcasts[0].host} Ã¢â‚¬Â¢ Category: {podcasts[0].category}
+                  Hosted by {podcasts[0].host} ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Category: {podcasts[0].category}
                 </p>
                 <div className="pt-2">
                   <button
