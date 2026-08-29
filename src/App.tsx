@@ -14,6 +14,8 @@ import { HomePage } from './pages/HomePage';
 import { SearchPage } from './pages/SearchPage';
 import { LibraryPage } from './pages/LibraryPage';
 import { ProfilePage } from './pages/ProfilePage';
+import { LiveEventsPage } from './pages/LiveEventsPage';
+import { IPopPage } from './pages/IPopPage';
 import { Playlist } from './types/music';
 
 const queryClient = new QueryClient();
@@ -41,6 +43,8 @@ export function App() {
                   <Routes>
                     <Route path="/" element={<HomePage />} />
                     <Route path="/search" element={<SearchPage />} />
+                    <Route path="/live-events" element={<LiveEventsPage />} />
+                    <Route path="/ipop" element={<IPopPage />} />
                     <Route path="/library" element={<LibraryPage onOpenCreatePlaylist={() => setCreatePlaylistOpen(true)} />} />
                     <Route path="/favorites" element={<LibraryPage onOpenCreatePlaylist={() => setCreatePlaylistOpen(true)} />} />
                     <Route path="/history" element={<LibraryPage onOpenCreatePlaylist={() => setCreatePlaylistOpen(true)} />} />

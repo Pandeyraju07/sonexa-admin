@@ -7,7 +7,9 @@ import {
   Heart, 
   History, 
   PlusCircle,
-  Headphones
+  Headphones,
+  Ticket,
+  Sparkles
 } from 'lucide-react';
 
 interface SidebarProps {
@@ -30,7 +32,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ onOpenCreatePlaylist }) => {
         </div>
         <div>
           <h1 className="text-xl font-bold tracking-tight bg-gradient-to-r from-white via-gray-200 to-primary bg-clip-text text-transparent">
-            TuneFlow
+            Sonexa
           </h1>
           <p className="text-[10px] text-primary/80 font-semibold uppercase tracking-widest">
             Music Stream
@@ -46,6 +48,14 @@ export const Sidebar: React.FC<SidebarProps> = ({ onOpenCreatePlaylist }) => {
         <NavLink to="/search" className={navLinkClass}>
           <Search className="w-5 h-5" />
           <span>Search & Browse</span>
+        </NavLink>
+        <NavLink to="/live-events" className={navLinkClass}>
+          <Ticket className="w-5 h-5 text-orange-400" />
+          <span>Live Events 🎟️</span>
+        </NavLink>
+        <NavLink to="/ipop" className={navLinkClass}>
+          <Sparkles className="w-5 h-5 text-pink-400" />
+          <span>Home of I-Pop 🇮🇳</span>
         </NavLink>
         <NavLink to="/library" className={navLinkClass}>
           <Library className="w-5 h-5" />
@@ -81,17 +91,17 @@ export const Sidebar: React.FC<SidebarProps> = ({ onOpenCreatePlaylist }) => {
           </button>
         </div>
         <div className="flex-1 overflow-y-auto space-y-2 pr-2 text-sm text-gray-400">
-          <NavLink to="/search?q=electronic" className="block truncate py-1.5 px-3 rounded-lg hover:text-white hover:bg-white/5 transition-colors">
-            🔥 Electronic Pulse
+          <NavLink to="/ipop" className="block truncate py-1.5 px-3 rounded-lg hover:text-white hover:bg-white/5 transition-colors">
+            🔥 I-Pop Superhits 2026
           </NavLink>
-          <NavLink to="/search?q=lofi" className="block truncate py-1.5 px-3 rounded-lg hover:text-white hover:bg-white/5 transition-colors">
-            ☕ Night Chill & Lo-Fi
+          <NavLink to="/live-events" className="block truncate py-1.5 px-3 rounded-lg hover:text-white hover:bg-white/5 transition-colors">
+            🎟️ Dil-Luminati Stadium Tour
           </NavLink>
-          <NavLink to="/search?q=synthwave" className="block truncate py-1.5 px-3 rounded-lg hover:text-white hover:bg-white/5 transition-colors">
-            🎸 Synthwave & Beats
+          <NavLink to="/search?q=acoustic" className="block truncate py-1.5 px-3 rounded-lg hover:text-white hover:bg-white/5 transition-colors">
+            🌿 Indie India Acoustic
           </NavLink>
-          <NavLink to="/search?q=trending" className="block truncate py-1.5 px-3 rounded-lg hover:text-white hover:bg-white/5 transition-colors">
-            ✨ Audius Top 50
+          <NavLink to="/search?q=punjabi" className="block truncate py-1.5 px-3 rounded-lg hover:text-white hover:bg-white/5 transition-colors">
+            ⚡ Pop Punjabi Heat
           </NavLink>
         </div>
       </div>
@@ -99,7 +109,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ onOpenCreatePlaylist }) => {
       <div className="p-4 m-3 rounded-xl bg-surface-light border border-white/5 flex items-center gap-3">
         <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
         <p className="text-xs text-gray-400">
-          Powered by <span className="text-white font-medium">Audius Catalog</span>
+          Powered by <span className="text-white font-medium">Sonexa Cloud</span>
         </p>
       </div>
     </aside>
